@@ -20,4 +20,4 @@ I build full-stack things for a living. Java / Spring Boot at the back, Vue 3 / 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-Also around here: Go, Python, MongoDB and Docker.
+Also around here: Go, Python, MongoDB and Docker Swarm.
