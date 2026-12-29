@@ -7,8 +7,7 @@ Some of them may explode — production keeps me humble.
 
 I build full-stack things for a living. Java / Spring Boot at the back, Vue 3 / TypeScript at the front, and REST, TCP/IP and MQTT in between, so hardware and other systems can talk to each other. Mostly, they talk. Sometimes, they argue.
 
-## By night (or when production lets me)
-
+## By night
 - **[ConnLab](https://github.com/gfmois/ConnLab)** — a fake TCP server for testing clients against a server that does not exist yet, is hard to reproduce, or is having a day off. Java 21, JavaFX, JSON configs, regex replies, hot reload.
 - **[Toolbox](https://github.com/gfmois/toolbox)** — an extensible CLI in Go to install and run plugins. Every developer needs a drawer of tools they swear are organised.
 
